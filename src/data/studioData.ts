@@ -307,6 +307,26 @@ export const COMPLETED_CLIENT_PROJECTS: CaseStudy[] = [
     liveUrl: 'https://neopolis-web.onrender.com/',
     liveLabel: 'Launch Plot Viewer',
   },
+  {
+    id: 'decorm-artifacts',
+    code: 'ARCH-03',
+    category: 'Web Apps',
+    title: 'DECORM — Architectural Artifacts & Sculptural D2C Flagship',
+    client: 'DECORM Studio • Vijayawada',
+    year: '2026',
+    summary:
+      'Editorial Wabi-Brutalist D2C storefront for cast-stone architectural artifacts, monolithic vessel basins, and devotional patina sculptures featuring patina swatches, stock filtering, and Direct UPI checkout.',
+    challenge:
+      'Artisanal stone and bronze-patina collections needed tactile material storytelling, dimension-level clarity, and frictionless mobile checkout without generic marketplace clutter.',
+    solution:
+      'Crafted an editorial e-commerce flagship with a 6-slide hero showcase, 28-artifact filterable catalog, patina finish selectors, provenance storytelling, and direct bag/checkout flow.',
+    impactMetric: '28 Artifacts',
+    impactLabel: '6 Curated Collections • D2C Flagship',
+    image: '/images/work-decorm.png',
+    tags: ['Bespoke E-Commerce', 'Editorial Flagship', 'Finish Swatches', 'D2C Storefront'],
+    liveUrl: 'https://www.decorm.in/',
+    liveLabel: 'Launch DECORM Site',
+  },
 ];
 
 export const PIPELINE_STAGES: PipelineStage[] = [
